@@ -1,6 +1,6 @@
 # SafeScan-CLI
 
-A beginner-friendly, CLI-based vulnerability scanner built for educational purposes. This tool helps cybersecurity students and interns learn about basic security assessment techniques.
+A beginner-friendly, CLI-based vulnerability scanner built for educational purposes.
 
 ## 🎥 Demo
 
@@ -35,7 +35,7 @@ This scanner performs the following security checks:
   - `Content-Security-Policy` (Resource control)
   - `X-Content-Type-Options` (MIME-sniffing protection)
   - And more...
-- Analyzes cookie security (Secure, HttpOnly, SameSite flags)
+- Analyses cookie security (Secure, HttpOnly, SameSite flags)
 - Detects server information leakage
 - Checks for dangerous HTTP methods (PUT, DELETE, TRACE)
 
@@ -48,9 +48,9 @@ This scanner performs the following security checks:
 - Checks for certificate name mismatches
 
 ### 4. **Report Generation**
-- Color-coded terminal output for easy reading
+- Colour-coded terminal output for easy reading
 - JSON export for programmatic processing
-- Severity-based finding categorization (Critical, High, Medium, Low, Info)
+- Severity-based finding categorisation (Critical, High, Medium, Low, Info)
 - Detailed recommendations for each finding
 
 ## 📋 Requirements
